@@ -110,9 +110,9 @@ python tools/export_docs.py             # SENARYOLAR.md'yi yeniden üret
   `scene` ve `p` (sahne ve parametreleri).
 - **Marka:** `engine/brand.py` ya da ortam değişkenleri: `BRAND_LINE1`, `BRAND_LINE2`, `BRAND_HANDLE`, `BRAND_LOGO`.
 - **Ses:** Kadın anlatıcı ElevenLabs **Matilda** (`XrExE9yKIg1WjnnlVkGX`, ücretsiz planda kullanılabilen çok dilli ses).
-  Ücretsiz plan ayda 10.000 karakter verdiği için şu an **Ders 1-36** Matilda, **Ders 37-51** yedek Piper sesiyle
-  (`tr_TR-fettah-medium`). Kota 24 Aralık'ta yenilenince kalanları tamamlamak için:
-  `ELEVEN_VOICE_ID=XrExE9yKIg1WjnnlVkGX python -m engine.build 37 38 39 ...` (aylık ~10.000 karakter ≈ 17-20 ders).
+  51 dersin tamamı Matilda sesiyle seslendirildi (Ders 37-51, 25 Aralık 2026'da kota yenilenince tamamlandı).
+  Ücretsiz plan ayda 10.000 karakter verir; `ELEVEN_VOICE_ID` ayarlı değilse yedek olarak Piper
+  (`tr_TR-fettah-medium`) kullanılır. Yeniden üretmek için: `ELEVEN_VOICE_ID=XrExE9yKIg1WjnnlVkGX python -m engine.build N`.
   Her cümle `assets/voice_cache/eleven/` altında önbelleğe alınır; yeniden render kota harcamaz.
   Ücretli planda (Starter+) yerli Türkçe sesler (ör. Elif, Derya) de kullanılabilir ve ticari lisans gelir.
 - **Müzik:** `assets/music/muzik_ana.mp3` (her ders parçanın farklı bir bölümünü kullanır).

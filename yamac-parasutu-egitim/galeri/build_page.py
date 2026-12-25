@@ -14,7 +14,7 @@ MODULES = [
     ("Termik ve Navigasyon", range(25, 29)), ("İleri Manevralar", range(29, 32)), ("Kalkış Ustalığı", range(32, 38)),
     ("İniş Ustalığı", range(38, 40)), ("Meteoroloji+", range(40, 46)), ("Pilot ve Ekipman", range(46, 52)),
 ]
-TEMP_VOICE = set(range(37, 52))  # Piper sesi; 24 Aralık'ta Matilda ile yenilenecek
+TEMP_VOICE = set()  # yedek (Piper) seste kalan dersler; galeri/temp_voice.json ile ayarlanır
 
 meta = {}
 for line in open(os.path.join(HERE, "meta.tsv"), encoding="utf-8"):
